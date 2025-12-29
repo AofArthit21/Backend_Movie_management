@@ -1,0 +1,39 @@
+# Dependency and Build Directories
+/node_modules
+/dist       # Typical output directory for compiled TypeScript/Babel (JS files)
+/build
+/coverage
+
+# Environment Variables (CRITICAL SECURITY)
+.env
+.env.local
+.env.*.local
+
+
+# Log and Temp Files
+npm-debug.log*
+.DS_Store # Mac operating system files
+/logs
+/tmp
+
+
+# TypeScript and Compiler Outputs
+# Ignore generated declaration files
+*.tsbuildinfo
+
+# Ignore output files that are usually ignored in the Node.js template
+*.js.map
+*.d.ts
+
+
+# IDE and Editor Files
+.idea/     # JetBrains IDEs
+.vscode/   # VS Code settings
+*.sublime-workspace
+
+
+# Database Files (If using local DB files like SQLite/MongoDB)
+
+*.sqlite
+*.db
+/data/db/* # MongoDB local data
